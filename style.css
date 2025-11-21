@@ -1,0 +1,56 @@
+.demo{
+    background-color: aqua;
+    width: 25%;
+    position: relative;
+
+    overflow: hidden;
+    
+}
+
+img{
+    width: 100%;
+    display: block;
+    transition: all 1s 1s;
+}
+.demo:hover img{
+    transform: scale(1.1);
+    
+}
+
+.content{
+    background-color: rgb(204, 84, 120,0.4);
+    text-align: center;
+    position: absolute;
+    top: 0;
+    height: 100%;
+    
+transition: all 1s;
+}
+
+
+.demo:hover .content{
+    transform: rotate(360deg);
+    opacity: 0;
+}
+.demo h2{
+    padding-block: 15px;
+    background-color: brown;
+    position: relative;
+    left:  100%;
+    transition: all 1s 2s;
+}
+
+.demo p{
+    background-color: blueviolet;
+    padding-inline: 10px;
+    position: relative;
+    left:  100%;
+    transition: all 1s 3s;
+
+}
+.demo:hover h2{
+    left: 0;
+}
+.demo:hover p{
+    left: 0;
+}
